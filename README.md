@@ -7,9 +7,4 @@
 
 ### :computer: My Projects
 
-- [kubeteach](https://github.com/dergeberl/kubeteach) - Learn kubernetes in kuberenetes
 - [multitool-container](https://github.com/dergeberl/multitool-container) - Three containers with useful tools for troubleshooting
-
-### Stats
-
-[![dergeberl's GitHub stats](https://github-readme-stats.vercel.app/api?username=dergeberl)](https://github.com/anuraghazra/github-readme-stats)
